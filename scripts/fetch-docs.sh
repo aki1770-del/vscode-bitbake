@@ -1,9 +1,9 @@
 #!/bin/bash
 
-# Tag: yocto-5.1.1
-BITBAKE_DOCS_COMMIT=846cf0555c1e56c8cdfa86fbfb5fdb1a46d7cbcf
-# Tag: yocto-5.1.1
-YOCTO_DOCS_COMMIT=9d9fde97364655b1b29398cc2f3742b44839fb39
+# Tag: zeus-22.0.4
+BITBAKE_DOCS_COMMIT=e7812810e271452fbd6ac16079283fda57b4fe91
+# Tag: zeus-22.0.4
+YOCTO_DOCS_COMMIT=978d030e65e0540c1074479b0967d50423cc9ff0
 
 BITBAKE_DOCS_LIST="bitbake-user-manual-metadata.rst bitbake-user-manual-ref-variables.rst"
 YOCTO_DOCS_LIST=" tasks.rst variables.rst"
